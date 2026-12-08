@@ -1,1 +1,10 @@
-# air-draw-sequencer
+# Air Draw Sequencer
+
+Webカメラで手を認識し、空中に描いた線が音楽になるブラウザアプリ。
+
+- 親指と人差し指をつまむ → 光る線を描く
+- ピンクの再生ラインが線と交差すると音が鳴る（高い位置ほど高音・ペンタトニック）
+- 手のひらを2秒開く → 最後の線を消去
+- マウス/タッチでも描画可能
+
+手認識: MediaPipe Hand Landmarker / 音: Web Audio API
